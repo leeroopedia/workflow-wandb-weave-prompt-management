@@ -1,0 +1,15 @@
+# Default configuration for Weave Prompt Management workflow
+#
+# Override any of these values via CLI flags or environment variables.
+
+# Weave project identifier (format: "entity/project" or just "project")
+weave_project: "prompt-management"
+
+# Default model configuration applied to EasyPrompt instances
+model:
+  name: "gpt-4o-mini"
+  temperature: 0.7
+  max_tokens: 1024
+
+# Logging level: DEBUG, INFO, WARNING, ERROR
+log_level: "INFO"
